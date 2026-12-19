@@ -8,6 +8,11 @@ Temas:
 1. Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger.
 2. GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades.
 3. Auditoria de Ataques de Força Bruta utilizando Kali Linux e Medusa.
+
+
+
+
+
 1. INTRODUÇÃO
 A cibersegurança é uma área da tecnologia da informação dedicada à proteção de sistemas, redes, dispositivos e informações contra ameaças digitais. Com o crescimento da utilização de serviços online e o aumento da quantidade de dados armazenados digitalmente, tornou-se essencial desenvolver mecanismos capazes de identificar, prevenir e combater ataques cibernéticos.
 
